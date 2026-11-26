@@ -1,0 +1,1 @@
+Coloca aquí el archivo logo.png para que la aplicación cargue la imagen oficial del logo de ÍNICIA.
